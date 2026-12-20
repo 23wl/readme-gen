@@ -1,0 +1,13 @@
+{
+  "name": "readme-gen",
+  "version": "1.0.0",
+  "description": "Generate a README skeleton from package.json.",
+  "type": "module",
+  "bin": { "readme-gen": "./bin/readme-gen.js" },
+  "main": "./src/index.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["readme","docs","cli"],
+  "author": "23wl",
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
